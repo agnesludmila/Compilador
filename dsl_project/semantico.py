@@ -132,6 +132,8 @@ class AnalisadorSemantico(valyriaDSLVisitor):
             if op == "+" and esq == "kessa" and dir_ == "kessa":
                 return "kessa"
             if esq in ("quptys", "daor") and dir_ in ("quptys", "daor"):
+                if op == "/":
+                    return "daor"
                 return "daor" if "daor" in (esq, dir_) else "quptys"
             raise ErroSemantico(
                 f"Erro semântico na linha {linha}: operador '{op}' inválido entre '{esq}' e '{dir_}'."
