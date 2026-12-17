@@ -113,6 +113,10 @@ class InterpretadorDSL(valyriaDSLVisitor):
         if op == "*":
             return esq * dir_
         if op == "/":
+            if dir_ == 0:
+                raise ZeroDivisionError(
+                    f"Erro em tempo de execução na linha {ctx.start.line}: divisão por zero."
+                )
             return esq / dir_
         if op == ">":
             return esq > dir_
