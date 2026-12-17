@@ -8,11 +8,6 @@ Compilers course project: a DSL implemented with **ANTLR4** and **Python**.
 - **Control flow:** `if` / `else` and `while` loop
 - **Domain-native commands:** `(...)` and `(...)`
 
-## How to set up and run
-1. **Install Python dependencies:**
-   ```bash
-   pip install antlr4-python3-runtime antlr4-tools
-
 # How to Run
 
 ## Prerequisites
