@@ -60,6 +60,7 @@ class InterpretadorDSL(valyriaDSLVisitor):
             valor = float(valor)
         self._set_variavel(nome, valor)
 
+#
     def visitCondicional(self, ctx: valyriaDSLParser.CondicionalContext):
         if bool(self.visit(ctx.expr())):
             self.visit(ctx.bloco(0))
@@ -84,7 +85,7 @@ class InterpretadorDSL(valyriaDSLVisitor):
             self.valor_rapuli = float(arg)
             percentual = self.valor_rapuli * 100 if 0.0 <= self.valor_rapuli <= 1.0 else self.valor_rapuli
             print(f"Iluminação ajustada para {percentual:.0f}% (valor {self.valor_rapuli:.2f})")
-
+#
 
     def visitExpr(self, ctx: valyriaDSLParser.ExprContext):
         if ctx.INT():
